@@ -1,3 +1,4 @@
+## General recommendations to choose the right size of the containers and nodes
 * Any single container is a part of a solution that could be part of a scope of solutions. The optimization task could not be estimated from global perspective.
 * Any requests and limits should be chosen according to the profile of workload deep understanding the internal machinery of the particular service that is running inside container
 * Pay attention to the resources that container consumes during the startup and a regular consumption.
