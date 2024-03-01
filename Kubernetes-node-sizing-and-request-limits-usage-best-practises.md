@@ -1,4 +1,3 @@
-The page aggregates well-known and best practices regarding to Kubernetes cluster and everything around it.
 
 ### General recommendations to choose the right size of the nodes and usage of containers request and limits
 * Any single container is a part of a solution that could be part of a scope of solutions. The optimization task could not be estimated from global perspective.
